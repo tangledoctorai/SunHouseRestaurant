@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sun House Restaurant – Restorant tradicional në Prishtinë, afër Bazenit të Germisë. Pjekje në grill prushi, menu javore dhe ambient i ngrohtë.">
+  <title>Sun House Restaurant | Prishtinë</title>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-sun">☀</span>
+        Sun House
+      </a>
+      <button class="nav-toggle" id="navToggle" data-i18n-aria="nav.toggle">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-i18n="nav.about">Rreth nesh</a></li>
+        <li><a href="#menu" data-i18n="nav.menu">Menu</a></li>
+        <li><a href="#gallery" data-i18n="nav.gallery">Galeria</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Kontakt</a></li>
+        <li class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="sq">SQ</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </li>
+        <li><a href="#reservation" class="btn-nav" data-i18n="nav.reserve">Rezervo</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-i18n="hero.eyebrow">Prishtinë · Afër Bazenit të Germisë</p>
+      <h1>Sun House<br><em>Restaurant</em></h1>
+      <p class="hero-tagline" data-i18n="hero.tagline">Shija e shtëpisë, ngrohtësia e diellit — pjekje tradicionale në grill prushi në një ambient të hapur dhe të këndshëm.</p>
+      <div class="hero-actions">
+        <a href="#reservation" class="btn btn-primary" data-i18n="hero.btnReserve">Rezervo tavolinë</a>
+        <a href="tel:+38345106106" class="btn btn-outline">+383 45 106 106</a>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-item">
+          <span class="meta-label" data-i18n="hero.hours">Orari</span>
+          <span class="meta-value">08:00 – 23:00</span>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <span class="meta-label" data-i18n="hero.location">Lokacioni</span>
+          <span class="meta-value">Sabit Vllahiu 26</span>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <span class="meta-label" data-i18n="hero.cuisine">Kuzhina</span>
+          <span class="meta-value" data-i18n="hero.cuisineValue">Tradicionale & Grill</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span data-i18n="hero.discover">Zbulo</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-label" data-i18n="about.label">Rreth nesh</span>
+          <h2 data-i18n-html="about.title">Një vend ku dielli takon <em>shijen</em></h2>
+          <p data-i18n="about.p1">Sun House Restaurant ndodhet në zemër të natyrës pranë Bazenit të Germisë, në Prishtinë. Restoranti ynë ofron një ambient të hapur, të ajrosur dhe plot me dritë — perfekt për dreka familjare, darka romantike apo takime me miqtë.</p>
+          <p data-i18n="about.p2">Specialiteti ynë janë pjatat e pjekura në grill prushi: biftek viçi, kotlete, troftë e freskët dhe pleskavicë shtëpie. Çdo vakt përgatitet me përbërës të freskët dhe receta tradicionale shqiptare.</p>
+          <ul class="about-features">
+            <li>
+              <span class="feature-icon">🔥</span>
+              <div>
+                <strong data-i18n="about.f1.title">Grill prushi</strong>
+                <p data-i18n="about.f1.text">Pjekje autentike me shijen e vërtetë të zjarrit</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon">🌿</span>
+              <div>
+                <strong data-i18n="about.f2.title">Ambient natyror</strong>
+                <p data-i18n="about.f2.text">Pranë Germisë — freski, hije dhe qetësi</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon">🍽</span>
+              <div>
+                <strong data-i18n="about.f3.title">Menu javore</strong>
+                <p data-i18n="about.f3.text">Oferta të reja çdo javë me çmime të arsyeshme</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="about-visual">
+          <div class="about-img about-img-1"></div>
+          <div class="about-img about-img-2"></div>
+          <div class="about-badge">
+            <span class="badge-number">☀</span>
+            <span class="badge-text" data-i18n-html="about.badge">Mirë se vini<br>në Sun House</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label" data-i18n="menu.label">Menu</span>
+        <h2 data-i18n-html="menu.title">Shijet tona <em>popullore</em></h2>
+        <p data-i18n="menu.subtitle">Pjatat më të kërkuara dhe ofertat speciale të Sun House Restaurant</p>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-card-img grill"></div>
+          <div class="menu-card-body">
+            <h3 data-i18n="menu.card1.title">Grill & Pjekje</h3>
+            <p data-i18n="menu.card1.text">Biftek viçi, kotlet i pjekur, pleskavicë shtëpie dhe mish i kombinuar — të gjitha në grill prushi.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img fish"></div>
+          <div class="menu-card-body">
+            <h3 data-i18n="menu.card2.title">Peshk i Freskët</h3>
+            <p data-i18n="menu.card2.text">Troftë e pjekur në grill prushi — specialiteti ynë i përditshëm, i shoqëruar me perime sezonale.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img soup"></div>
+          <div class="menu-card-body">
+            <h3 data-i18n="menu.card3.title">Supë & Sallata</h3>
+            <p data-i18n="menu.card3.text">Supë ditore, sallatë mix, djath dhe speca — fillim i përsosur për çdo vakt.</p>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img dessert"></div>
+          <div class="menu-card-body">
+            <h3 data-i18n="menu.card4.title">Ëmbëlsira</h3>
+            <p data-i18n="menu.card4.text">Lava cake me akullore, sallatë frutash me çokollatë — përfundim i ëmbël për darkën tuaj.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label" data-i18n="gallery.label">Galeria</span>
+        <h2 data-i18n-html="gallery.title">Momentet tona <em>të bukura</em></h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item g1"></div>
+        <div class="gallery-item g2"></div>
+        <div class="gallery-item g3"></div>
+        <div class="gallery-item g4"></div>
+        <div class="gallery-item g5"></div>
+        <div class="gallery-item g6"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reservation" id="reservation">
+    <div class="container">
+      <div class="reservation-box">
+        <div class="reservation-text">
+          <span class="section-label" data-i18n="reservation.label">Rezervimi</span>
+          <h2 data-i18n-html="reservation.title">Rezervo <em>tavolinën</em> tënde</h2>
+          <p data-i18n="reservation.text">Për menu javore dhe oferta speciale, rezervimi është i detyrueshëm. Na telefono ose dërgo një mesazh — ju mirëpresim me kënaqësi!</p>
+          <div class="phone-numbers">
+            <a href="tel:+38345106106" class="phone-link">
+              <span class="phone-icon">📞</span>
+              <span>+383 45 106 106</span>
+            </a>
+            <a href="tel:+38344830314" class="phone-link">
+              <span class="phone-icon">📞</span>
+              <span>+383 44 830 314</span>
+            </a>
+          </div>
+        </div>
+        <div class="reservation-hours">
+          <h3 data-i18n="reservation.hoursTitle">Orari i punës</h3>
+          <table class="hours-table">
+            <tr><td data-i18n="day.mon">E Hënë</td><td>08:00 – 23:00</td></tr>
+            <tr><td data-i18n="day.tue">E Martë</td><td>08:00 – 23:00</td></tr>
+            <tr><td data-i18n="day.wed">E Mërkurë</td><td>08:00 – 23:00</td></tr>
+            <tr><td data-i18n="day.thu">E Enjte</td><td>08:00 – 23:00</td></tr>
+            <tr><td data-i18n="day.fri">E Premte</td><td>08:00 – 23:00</td></tr>
+            <tr><td data-i18n="day.sat">E Shtunë</td><td>08:00 – 23:00</td></tr>
+            <tr><td data-i18n="day.sun">E Diel</td><td>08:00 – 23:00</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-label" data-i18n="contact.label">Kontakt & Lokacion</span>
+          <h2 data-i18n-html="contact.title">Na <em>gjeni</em> këtu</h2>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <strong data-i18n="contact.address">Adresa</strong>
+                <p>Sabit Vllahiu 26<br>10000 Prishtinë, Kosovë</p>
+                <p class="contact-sub" data-i18n="contact.addressSub">Afër Bazenit të Germisë · Rruga Shpetim Robaj</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div>
+                <strong data-i18n="contact.phone">Telefoni</strong>
+                <p><a href="tel:+38345106106">+383 45 106 106</a></p>
+                <p><a href="tel:+38344830314">+383 44 830 314</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🗺</span>
+              <div>
+                <strong data-i18n="contact.location">Lokacioni</strong>
+                <p class="contact-sub">Plus Code: M5CX+PM Prishtinë</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="map-container">
+          <img src="images/map.jpg" data-i18n-title="contact.mapTitle" alt="Sun House Restaurant – Lokacioni">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-sun">☀</span>
+        <span>Sun House Restaurant</span>
+      </div>
+      <p class="footer-copy">© 2026 Sun House Restaurant · Prishtinë, Kosovë</p>
+      <p class="footer-tagline" data-i18n="footer.tagline">Ju mirëpresim! · Good Morning 🌞</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

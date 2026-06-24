@@ -1,0 +1,52 @@
+# Sun House Restaurant
+
+> Traditional Albanian restaurant in Pristina (Prishtinë), Kosovo, near Germia Park swimming pool (Bazeni i Germisë). Charcoal grill specialties, fresh trout, beef steak, house pljeskavica. Open daily 08:00–23:00. Languages: Albanian (SQ), English (EN).
+
+## Quick facts
+
+- **Name:** Sun House Restaurant
+- **Type:** Restaurant / FoodEstablishment
+- **Cuisine:** Albanian, Balkan, traditional grill (grill prushi / charcoal)
+- **Price range:** €9–€22 per person (mid-range)
+- **Rating:** ~4.2/5 (Google & Facebook reviews)
+- **Reservation:** Recommended for special offers; call to reserve a table
+
+## Contact
+
+- **Address:** Sabit Vllahiu 26, Rruga Shpetim Robaj, 10000 Prishtinë, Kosovo
+- **Near:** Germia Park pool (Bazeni i Germisë)
+- **Plus Code:** M5CX+PM Prishtinë
+- **Phone:** +383 45 106 106, +383 44 830 314
+- **Google Maps:** https://www.google.com/maps/place/Sun+house+restaurant/@42.6717553,21.1991857,17z
+- **Coordinates:** 42.6717553, 21.1991857
+
+## Opening hours
+
+Every day (Monday–Sunday): **08:00 – 23:00**
+
+## Menu highlights
+
+### Grill & Roasts (Grill & Pjekje)
+Beef steak (biftek viçi), roasted cutlet (kotlet), house pljeskavica, mixed grill — all on charcoal.
+
+### Fresh Fish (Peshk i Freskët)
+Trout grilled on charcoal (troftë në grill prushi) — daily specialty with seasonal vegetables.
+
+### Soup & Salads (Supë & Sallata)
+Daily soup, mixed salad, cheese, peppers.
+
+### Desserts (Ëmbëlsira)
+Lava cake with ice cream, fruit salad with chocolate.
+
+## Features
+
+- Outdoor seating in natural setting near Germia
+- Takeaway and delivery available
+- Family-friendly atmosphere
+- Traditional Albanian recipes and fresh ingredients
+
+## Website
+
+- **URL:** https://sunhouse-restaurant.com/
+- **Structured data:** JSON-LD Restaurant schema on homepage
+- **Sitemap:** /sitemap.xml

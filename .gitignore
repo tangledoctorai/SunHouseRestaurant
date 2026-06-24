@@ -1,0 +1,13 @@
+# Generated / large artifacts
+sun-house-ipad-demo.zip
+ipad-demo/sun-house-offline.html
+ipad-demo/fonts/*.woff2
+ipad-demo/images/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+Sun House Restaurant – Offline-Demo für iPad
+============================================
+
+WICHTIG: Nicht index.html öffnen!
+Öffne stattdessen: sun-house-offline.html
+
+So geht's:
+1. ZIP entpacken (oder Ordner per AirDrop kopieren)
+2. App "Dateien" öffnen
+3. sun-house-offline.html antippen → öffnet in Safari
+4. Flugmodus zum Testen einschalten – alles läuft offline
+
+Warum eine einzelne Datei?
+Safari auf dem iPad lädt bei index.html keine externen
+CSS-/JS-Dateien aus dem Ordner. sun-house-offline.html
+enthält alles eingebettet (Styles, Script, Bilder).
+
+Telefon-Links (tel:) funktionieren weiterhin.
+Sprachwechsel SQ / EN funktioniert offline.
